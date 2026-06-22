@@ -1,0 +1,17 @@
+nlocal,split,probe_acc,knn_acc,eval_dataset,ckpt_relpath,wallclock_eval_s,timestamp
+0,1000,41.4600,3.5200,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal0_uniform200/1000/dino_e200.pt,35.6,2026-06-17T09:12:11
+0,2000,43.5500,4.5000,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal0_uniform200/2000/dino_e200.pt,72.3,2026-06-17T09:13:23
+0,4000,45.8900,6.0600,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal0/4000/dino_s3000.pt,34.8,2026-06-17T09:13:58
+0,8000,48.6600,7.3200,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal0_uniform200/8000/dino_e200.pt,74.9,2026-06-17T09:15:13
+0,16000,57.0700,12.9200,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal0_uniform200/16000/dino_e200.pt,73.1,2026-06-17T09:16:26
+0,32000,70.0700,26.5900,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal0/32000/dino_s25000.pt,34.5,2026-06-17T09:17:01
+0,64000,75.0000,33.7900,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal0/64000/dino_s50000.pt,79.7,2026-06-17T09:18:20
+0,100000,77.9800,35.7700,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal0/100000/dino_s78000.pt,43.8,2026-06-17T09:19:04
+4,1000,40.8400,3.4800,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal4_uniform200/1000/dino_e200.pt,73.9,2026-06-17T09:20:18
+4,2000,45.3600,4.8800,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal4_uniform200/2000/dino_e200.pt,35.1,2026-06-17T09:20:53
+4,4000,48.3300,6.1600,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal4/4000/dino_s3000.pt,80.8,2026-06-17T09:22:14
+4,8000,48.8700,7.7600,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal4_uniform200/8000/dino_e200.pt,35.1,2026-06-17T09:22:49
+4,16000,52.8200,11.6000,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal4_uniform200/16000/dino_e200.pt,73.9,2026-06-17T09:24:03
+4,32000,65.5100,25.3600,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal4/32000/dino_s25000.pt,77.2,2026-06-17T09:25:20
+4,64000,75.1300,35.4000,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal4/64000/dino_s50000.pt,35.8,2026-06-17T09:25:56
+4,100000,79.4500,39.7700,cifar10+tiny_imagenet_val,reducing-data-in-visual-ai/checkpoints_pil_style_nlocal4/100000/dino_s78000.pt,76.8,2026-06-17T09:27:13

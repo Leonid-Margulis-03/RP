@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Data and checkpoints (do not commit; redownloadable)
+*.pth
+*.ckpt
+data/cifar-10-batches-py/
+data/cifar-10-python.tar.gz
+data/tiny-imagenet-200/
+checkpoints*/
+*.zip
+
+# Logs
+*.log
+wandb/
+runs/
